@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chemistry Quiz</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Chemistry Quiz</h1>
+
+    <form id="quizForm" onsubmit="return handleSubmit(event)">
+      <!-- Student Info -->
+      <div class="student-info">
+        <label>Name: <input type="text" name="name" required></label>
+        <label>Matric No: <input type="text" name="matno" required></label>
+        <label>Department: <input type="text" name="dept" required></label>
+        <label>Course: <input type="text" name="course" required></label>
+      </div>
+
+      <h2>Part A: Multiple Choice</h2>
+      <p>1. What is the homologous series of methane?</p>
+      <input type="text" name="q1">
+
+      <p>2. What is the homologous series of ethanol?</p>
+      <input type="text" name="q2">
+
+      <p>3. What is the homologous series of methanal?</p>
+      <input type="text" name="q3">
+
+      <p>4. General formula of alkenes?</p>
+      <input type="text" name="q4">
+
+      <h2>Part B: Functional Groups</h2>
+      <p>5. Functional group of alcohol?</p>
+      <input type="text" name="q5">
+
+      <p>6. Functional group of carboxylic acid?</p>
+      <input type="text" name="q6">
+
+      <h2>Part C: Matching</h2>
+      <p>7. Match "Alkyne" with its formula</p>
+      <input type="text" name="q7">
+
+      <p>8. First member of aldehyde series</p>
+      <input type="text" name="q8">
+
+      <h2>Part D: Short Answer</h2>
+      <p>9. Structural formula of methanoic acid functional group?</p>
+      <input type="text" name="q9">
+
+      <p>10. Carbonyl group structure?</p>
+      <input type="text" name="q10">
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz Results</h1>
+    <p><b>Name:</b> <span id="studentName"></span></p>
+    <p><b>Matric No:</b> <span id="matno"></span></p>
+    <p><b>Department:</b> <span id="dept"></span></p>
+    <p><b>Course:</b> <span id="course"></span></p>
+
+    <h2>Your Score</h2>
+    <div id="score"></div>
+
+    <h2>Review</h2>
+    <div id="feedback"></div>
+  </div>
+
+  <script>
+    document.getElementById("studentName").innerText = localStorage.getItem("studentName");
+    document.getElementById("matno").innerText = localStorage.getItem("matno");
+    document.getElementById("dept").innerText = localStorage.getItem("dept");
+    document.getElementById("course").innerText = localStorage.getItem("course");
+    document.getElementById("score").innerText = localStorage.getItem("quizScore");
+    document.getElementById("feedback").innerHTML = localStorage.getItem("quizFeedback");
+  </script>
+</body>
+</html>
